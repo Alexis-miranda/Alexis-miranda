@@ -2,7 +2,7 @@
 
 **Junior Java Backend Developer · IT Support · Data Integration**
 
-📍 Geneva, Switzerland · EU citizen, Swiss B permit · Open to junior developer, application support, IT support and data roles in Geneva and Lausanne
+Geneva, Switzerland · EU citizen, Swiss B permit · Open to junior developer, application support, IT support and data roles in Geneva and Lausanne
 
 [Portfolio & CV (FR/EN)](https://alexis-portfolio-lovat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alexis-aquino-miranda-053b0a252) · [Email](mailto:alexaquinomiranda@gmail.com)
 
@@ -14,7 +14,7 @@ My main project, **FlowForge ETL**, is a file-processing platform inspired by th
 
 I use AI coding assistants as a productivity tool, and I review and test everything that goes into my code.
 
-## ⭐ Featured project: [FlowForge ETL](https://github.com/Alexis-miranda/flowforge-etl)
+## Featured project: [FlowForge ETL](https://github.com/Alexis-miranda/flowforge-etl)
 
 **The problem:** in finance, data files arrive every day. They must be validated, traced and protected against duplicates before they reach downstream systems.
 
@@ -30,13 +30,13 @@ I use AI coding assistants as a productivity tool, and I review and test everyth
 React dashboard → REST API (Spring Boot) → PostgreSQL + outbox → RabbitMQ → Worker → Cash pipeline → PostgreSQL + FRONT file
 ```
 
-📖 [Full case study on my portfolio](https://alexis-portfolio-lovat.vercel.app/projects/flowforge-etl)
+[Full case study on my portfolio](https://alexis-portfolio-lovat.vercel.app/projects/flowforge-etl)
 
 ### Other project
 
 **[Football Championship Microservices](https://github.com/Alexis-miranda/collectionPlayers)**: Spring Boot services for players, teams and statistics, with REST, OpenFeign, Spring Data JPA, PostgreSQL and MySQL.
 
-## 🛠️ Tech stack
+## Tech stack
 
 | Area | Tools |
 | --- | --- |
@@ -47,7 +47,7 @@ React dashboard → REST API (Spring Boot) → PostgreSQL + outbox → RabbitMQ 
 | Support & tools | Incident management, ticketing, Jira, Confluence, SharePoint, Agile/Scrum |
 | Basics | React, TypeScript, AWS, Azure, Kubernetes, OpenShift |
 
-## 💼 Experience
+## Experience
 
 - **Cleaning and Maintenance Agent**, JL Service SA, Geneva · May 2026 – present
 - **Landscaper**, Uni'Vert SA, Gruyère (FR) · Sep 2025 – Dec 2025
@@ -55,12 +55,12 @@ React dashboard → REST API (Spring Boot) → PostgreSQL + outbox → RabbitMQ 
 - **IT Support Intern**, Fractalia Remote Systems, Spain · Jan 2023 – Jun 2023: user support, incident resolution, ticketing and documentation (Jira, Confluence, SharePoint) in an Agile/Scrum team
 - **Self-directed practice: Markit EDM and SQL** · 2023: loading, validating and distributing financial data (CSV, XML, Excel via SFTP), SQL queries, Front Office / Back Office data flows. Learning access, outside any employment contract.
 
-## 🎓 Education & certificates
+## Education & certificates
 
 - **Higher Technician Diploma in Cross-Platform Application Development (DAM)**, IES Barajas, Madrid · 2021 – 2023
 - Google Technical Support Fundamentals · Red Hat Linux Fundamentals · IBM Introduction to Containers (Docker, Kubernetes, OpenShift)
 - Google Data Analytics Professional Certificate (in progress)
 
-## 🌍 Languages
+## Languages
 
 Spanish (native) · French (B1+, used daily) · English (A2, intensive course in progress)
