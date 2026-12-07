@@ -1,99 +1,66 @@
 # Alexis Aquino Miranda
 
-**Software Developer | Java & Backend | ETL & Data Integration**
+**Junior Java Backend Developer · IT Support · Data Integration**
 
-Geneva, Switzerland
+📍 Geneva, Switzerland · EU citizen, Swiss B permit · Open to junior developer, application support, IT support and data roles in Geneva and Lausanne
 
-Software developer with a Higher Vocational Diploma in Multiplatform Application Development (DAM) and a technical background spanning backend development, IT support, and practical data integration.
+[Portfolio & CV (FR/EN)](https://alexis-portfolio-lovat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alexis-aquino-miranda-053b0a252) · [Email](mailto:alexaquinomiranda@gmail.com)
 
-My main focus is Java backend development with Spring Boot, REST APIs, relational databases, and software testing. I also have hands-on experience with ETL workflows in a banking environment, including Markit EDM, SQL queries, file processing, SFTP transfers, and data flows between Front Office and Back Office systems.
+---
 
-I apply these skills through personal software projects, with particular attention to modular design, reliable data processing, asynchronous communication, and maintainable code.
+I'm a junior developer with a Higher Technician Diploma in Cross-Platform Application Development (DAM). I build backend applications with **Java 21 and Spring Boot**, and I'm especially interested in data flows: import, validation, traceability and distribution.
 
-## Technical Skills
+My main project, **FlowForge ETL**, is a file-processing platform inspired by the data-management tools used in banking. I also bring **IT support** experience (incident diagnosis, ticketing, documentation, Agile/Scrum) and self-directed practice with **Markit EDM and SQL** on financial data.
 
-**Backend Development**
-- Java 21, Spring Boot
-- REST API design and development
-- Spring Data JPA, Hibernate, JDBC
-- Maven and microservices fundamentals
+I use AI coding assistants as a productivity tool, and I review and test everything that goes into my code.
 
-**Data Engineering & Integration**
-- SQL, SQL Server, PostgreSQL, MySQL
-- ETL workflows and data validation
-- Markit EDM (practical experience)
-- CSV, XML, and Excel file processing
-- SFTP file transfers
-- RabbitMQ and asynchronous messaging
+## ⭐ Featured project: [FlowForge ETL](https://github.com/Alexis-miranda/flowforge-etl)
 
-**Testing & Development Tools**
-- JUnit 5, Mockito
-- Git, GitHub, Postman
-- Docker and Linux fundamentals
-- Python for data analysis
+**The problem:** in finance, data files arrive every day. They must be validated, traced and protected against duplicates before they reach downstream systems.
 
-## Professional & Practical Experience
+**What FlowForge does:**
 
-**IT Support Intern — Fractalia Remote System**  
-January 2023 – June 2023
+- Imports CSV files through a secured REST API (Spring Security, ADMIN/VIEWER roles, BCrypt)
+- Validates every row, keeps rejection reasons and persists data in PostgreSQL (Flyway migrations)
+- Processes requests asynchronously and reliably: PostgreSQL outbox → RabbitMQ → worker, with retries and a dead-letter queue
+- Blocks duplicate loads with SHA-256 hashing and generates FRONT output files
+- 9 Maven modules, React/TypeScript dashboard, Docker Compose, GitHub Actions, JUnit 5 and Mockito tests
 
-- Assisted users and diagnosed common technical incidents.
-- Followed up on support tickets and documented troubleshooting steps.
-- Worked with Jira, Confluence, HERMÈS, and SharePoint in an Agile/Scrum environment.
+```
+React dashboard → REST API (Spring Boot) → PostgreSQL + outbox → RabbitMQ → Worker → Cash pipeline → PostgreSQL + FRONT file
+```
 
-**Practical ETL Experience — Banking Environment**  
-Markit EDM | 2023
+📖 [Full case study on my portfolio](https://alexis-portfolio-lovat.vercel.app/projects/flowforge-etl)
 
-- Processed and routed CSV, XML, and Excel files received through SFTP.
-- Used SQL queries, joins, unions, and views to work with relational data.
-- Applied data validation, transformation, routing, and distribution rules.
-- Worked with data flows between Front Office and Back Office systems.
+### Other project
 
-## Featured Projects
+**[Football Championship Microservices](https://github.com/Alexis-miranda/collectionPlayers)**: Spring Boot services for players, teams and statistics, with REST, OpenFeign, Spring Data JPA, PostgreSQL and MySQL.
 
-### [FlowForge ETL](https://github.com/Alexis-miranda/flowforge-etl)
+## 🛠️ Tech stack
 
-A modular ETL engine developed with Java 21, designed to validate, process, persist, and track data deliveries.
+| Area | Tools |
+| --- | --- |
+| Backend | Java 21, Spring Boot, Spring Security, REST APIs, Maven |
+| Data | SQL, PostgreSQL, SQL Server, MySQL, Flyway, ETL, Markit EDM, Python (data analysis) |
+| Integration | RabbitMQ, Transactional Outbox, CSV/XML, SFTP |
+| Quality & DevOps | JUnit 5, Mockito, Docker, Docker Compose, GitHub Actions, Git, Linux |
+| Support & tools | Incident management, ticketing, Jira, Confluence, SharePoint, Agile/Scrum |
+| Basics | React, TypeScript, AWS, Azure, Kubernetes, OpenShift |
 
-- Modular Maven architecture.
-- CSV validation and SQL Server persistence.
-- RabbitMQ-based asynchronous processing.
-- Transactional Outbox pattern and delivery tracking.
-- Error handling, recovery mechanisms, and automated tests.
+## 💼 Experience
 
-**Technologies:** Java 21, Maven, SQL Server, RabbitMQ, JUnit 5, Mockito.
+- **Cleaning and Maintenance Agent**, JL Service SA, Geneva · May 2026 – present
+- **Landscaper**, Uni'Vert SA, Gruyère (FR) · Sep 2025 – Dec 2025
+- **Agricultural Worker**, Gapany farm, Écharlens (FR) · Mar 2024 – Aug 2025
+- **IT Support Intern**, Fractalia Remote Systems, Spain · Jan 2023 – Jun 2023: user support, incident resolution, ticketing and documentation (Jira, Confluence, SharePoint) in an Agile/Scrum team
+- **Self-directed practice: Markit EDM and SQL** · 2023: loading, validating and distributing financial data (CSV, XML, Excel via SFTP), SQL queries, Front Office / Back Office data flows. Learning access, outside any employment contract.
 
-### [Football Championship Microservices](https://github.com/Alexis-miranda/collectionPlayers)
+## 🎓 Education & certificates
 
-A backend application exploring microservices for managing players, teams, matches, championships, and statistics.
+- **Higher Technician Diploma in Cross-Platform Application Development (DAM)**, IES Barajas, Madrid · 2021 – 2023
+- Google Technical Support Fundamentals · Red Hat Linux Fundamentals · IBM Introduction to Containers (Docker, Kubernetes, OpenShift)
+- Google Data Analytics Professional Certificate (in progress)
 
-- Service-oriented backend structure.
-- REST communication and OpenFeign.
-- Relational data persistence across PostgreSQL and MySQL.
+## 🌍 Languages
 
-**Technologies:** Java, Spring Boot, Spring Data JPA, Hibernate, OpenFeign, PostgreSQL, MySQL.
-
-## Education
-
-**Higher Vocational Diploma in Multiplatform Application Development (DAM)**  
-IES Barajas — Madrid, Spain  
-September 2021 – June 2023
-
-## Current Development Focus
-
-- Java and Spring Boot backend development.
-- SQL querying and relational database design.
-- ETL processes and data integration.
-- Linux administration, testing, and application reliability.
-
-## Languages
-
-- Spanish — Native
-- French — B1
-- English — A2
-
-## Contact
-
-- **Portfolio:** [alexis-portfolio-lovat.vercel.app](https://alexis-portfolio-lovat.vercel.app/)
-- **LinkedIn:** [Alexis Aquino Miranda](https://www.linkedin.com/in/alexis-aquino-miranda-053b0a252/)
-- **Email:** [alexaquinomiranda@gmail.com](mailto:alexaquinomiranda@gmail.com)
+Spanish (native) · French (B1+, used daily) · English (A2, intensive course in progress)
